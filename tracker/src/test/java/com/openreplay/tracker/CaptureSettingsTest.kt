@@ -18,8 +18,8 @@ class CaptureSettingsTest {
     }
 
     @Test
-    fun `resolution per recording quality is unchanged`() {
-        assertEquals(480, getCaptureSettings(fps = 1, quality = RecordingQuality.Low).third)
+    fun `resolution per recording quality`() {
+        assertEquals(384, getCaptureSettings(fps = 1, quality = RecordingQuality.Low).third)
         assertEquals(720, getCaptureSettings(fps = 1, quality = RecordingQuality.Standard).third)
         assertEquals(1080, getCaptureSettings(fps = 1, quality = RecordingQuality.High).third)
     }

@@ -690,7 +690,8 @@ fun getCaptureSettings(fps: Int, quality: RecordingQuality): Triple<Int, Int, In
         RecordingQuality.High -> 60
     }
     val imgResolution = when (quality) {
-        RecordingQuality.Low -> 480
+        // Idilio: 384 instead of upstream's 480 (x0.8, as iOS 1.25 -> 1.0), ~36% fewer pixels per frame.
+        RecordingQuality.Low -> 384
         RecordingQuality.Standard -> 720
         RecordingQuality.High -> 1080
     }
